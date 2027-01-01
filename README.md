@@ -74,4 +74,6 @@ Pranav Oswal
 Suyash Pekhale  
 Satyam Soni
 
+## Licence
 
+© 2026 Sanskar Tiwari, Siddhant Patil, Rohan Tatar, Pranav Oswal, Suyash Pekhale and Satyam Soni. All rights reserved. You may view this project, but you need our written permission to use any part of it. See [LICENSE](LICENSE).
