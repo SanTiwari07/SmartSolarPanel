@@ -1,79 +1,78 @@
-# ☀️ Smart Solar Panel
-This project demonstrates a basic smart solar panel system using an Arduino UNO, LDR sensors, and a servo motor to track the direction of sunlight and adjust the panel's orientation accordingly.
-![iidtl final](https://github.com/user-attachments/assets/c684836d-c00c-48a8-8b88-aa59c9a6a004)
+<p align="center">
+  <img src="docs/images/banner.webp" width="100%" alt="Smart Solar Panel: follows the sun by sensing its light.">
+</p>
 
+<h1 align="center">Smart Solar Panel</h1>
 
-# 📌 Features
-Dual LDR sensors for detecting light intensity on left and right sides.
+<p align="center">
+  <strong>A small solar panel that turns to face the light.</strong><br>
+  An Arduino, two light sensors and one motor.
+</p>
 
-Servo motor that rotates to follow the direction of maximum light.
+<p align="center">
+  <a href="#see-it-working"><img src="https://img.shields.io/badge/Demo_video-475569?style=for-the-badge" alt="Demo video"></a>
+  <a href="https://santiwari07.github.io/projects/smart-solar-panel/"><img src="https://img.shields.io/badge/Project_page-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Project page"></a>
+</p>
 
-Real-time light tracking with serial monitor logs.
+A fixed panel faces the sun for only part of the day. Ours asks a simple question ten times a second: is it brighter on the left or on the right?
 
-Simple hardware implementation using Arduino and basic electronic components.
+<table>
+  <tr>
+    <td width="42%" valign="top"><img src="docs/images/panel.webp" alt="The finished model: a small solar panel on a wooden arm over a box with the Arduino"></td>
+    <td width="58%" valign="top"><strong>How it follows the light</strong><br><br>
+    1. Two light sensors sit on either side of the panel.<br><br>
+    2. The Arduino compares them.<br><br>
+    3. If they differ by more than 100, the motor turns one degree towards the brighter side.<br><br>
+    4. Nearly equal? It stays still, so it does not shake.</td>
+  </tr>
+</table>
 
-# 🔧 Components Used
-Component	Quantity
-Arduino UNO	1
-LDR (Light Sensor)	2
-Servo Motor (SG90)	1
-Resistors (220Ω)	3
-Capacitor (1µF)	1
-Red LED	1
-Battery (1.5V AA)	3
-Battery Holder	1
-Breadboard & Wires	As needed
-![component](https://github.com/user-attachments/assets/c0848311-bd56-4c2c-b072-86cada161f92)
-
-# 🧠 How It Works
-Two LDRs (left and right) measure the light intensity.
-
-The Arduino compares both values.
-
-If there is a significant difference, it adjusts the servo motor to point toward the stronger light source.
-
-An LED is used to indicate power or status (optional).
-
-# 🧪 Circuit Diagram
-The complete schematic is available in the schematic.png file.
-![TinkerCAD Project Diagram](https://github.com/user-attachments/assets/2044a64e-954b-47ba-affd-c8cbd7ee9e7b)
-You can also simulate and test this in Tinkercad.
-
-Schematic Diagram -
-
-![Solar Panel Schematic Diagram](https://github.com/user-attachments/assets/558f6ff6-9b66-4803-9ec2-bc7ba8d1aa79)
-
-# 🚀 Getting Started
-Connect all components as per the circuit diagram.
-
-Upload the code to your Arduino UNO using the Arduino IDE.
-
-Open the Serial Monitor to observe the LDR values and servo movements.
-
-Test by shining light on either LDR and observe the servo motor rotation.
-
-# 📝 Future Improvements
-Add a second axis for vertical tracking.
-
-Use a solar panel to power the system.
-
-Store peak sunlight time and direction using RTC and EEPROM.
-
-Implement energy storage and automatic night shutdown.
-
-# 📷 Demo
-   
+## See it working
 
 https://github.com/user-attachments/assets/ccc5c155-cfa2-4b1a-bda5-830c56fd95cc
 
-# 🧑‍💻 Developed by
-Sanskar Tiwari  
-Siddhant Patil  
-Rohan Tatar  
-Pranav Oswal  
-Suyash Pekhale  
-Satyam Soni
+## The circuit
+
+<p align="center">
+  <img src="docs/images/circuit.webp" width="82%" alt="Tinkercad circuit: solar panel, Arduino Uno, breadboard, two light sensors, one servo and three batteries">
+</p>
+
+| Part | Count |
+|---|---:|
+| Arduino Uno | 1 |
+| Light sensor (LDR) | 2 |
+| SG90 servo motor | 1 |
+| 220 Ω resistor | 3 |
+| 1 µF capacitor | 1 |
+| Red LED | 1 |
+| 1.5 V AA battery | 3 |
+
+<details>
+<summary><strong>Schematic</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="docs/images/schematic.webp" width="100%" alt="Schematic of the smart solar panel">
+</p>
+
+</details>
+
+The code is one file: [`IIDTL_Code.ino`](IIDTL_Code.ino).
+
+## Good to know
+
+- It turns left and right only. It does not tilt up and down.
+- There are no measurements here of how much extra power it collects.
+
+## Made by
+
+Sanskar Tiwari, Siddhant Patil, Rohan Tatar, Pranav Oswal, Suyash Pekhale and Satyam Soni.
+
+This project is finished and archived. Thank you for stopping by.
 
 ## Licence
 
 © 2026 Sanskar Tiwari, Siddhant Patil, Rohan Tatar, Pranav Oswal, Suyash Pekhale and Satyam Soni. All rights reserved. You may view this project, but you need our written permission to use any part of it. See [LICENSE](LICENSE).
+
+<p align="center"><sub><b>Smart Solar Panel</b> · <a href="https://santiwari07.github.io">More projects by Sanskar Tiwari</a></sub></p>
